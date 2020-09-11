@@ -1,0 +1,12 @@
+Anbox is not installed by default, however it is available in the repository.
+
+To setup Anbox, run the following command:
+
+```
+$ sudo pacman -Syu
+$ sudo pacman -S anbox-image
+```
+
+Once asked for confirm, press "y" and reboot the device.
+
+After done, Anbox will start and you can tap on the Anbox icon to start the container.
