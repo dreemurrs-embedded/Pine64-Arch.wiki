@@ -7,6 +7,6 @@ $ sudo pacman -Syu
 $ sudo pacman -S anbox-image
 ```
 
-Once asked for confirm, press "y" and reboot the device.
+Once asked for confirm, press "y" and reboot the device after the installation.
 
-After done, Anbox will start and you can tap on the Anbox icon to start the container.
+After done, you can tap on the Anbox icon to start the container.
