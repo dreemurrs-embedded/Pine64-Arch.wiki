@@ -4,7 +4,7 @@ To setup Anbox, run the following command:
 
 ```
 $ sudo pacman -Syu
-$ sudo pacman -S anbox-image
+$ sudo pacman -S anbox-image-aarch64
 ```
 
 Once asked for confirm, press "y" and reboot the device after the installation.
