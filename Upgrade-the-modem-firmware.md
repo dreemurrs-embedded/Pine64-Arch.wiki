@@ -16,7 +16,7 @@ To upgrade the firmware you need to clone [this repository](https://github.com/B
 
 After done, change to the directory and run this command and patiently wait:
 ```
-[~/quectel_eg25_recovery] $ sudo qfirehose -f ./
+[~/quectel_eg25_recovery] $ sudo ./qfirehose -f ./
 ```
 
 **It is recommended to disable sleep mode, or plug the device into the charger while upgrading the firmware! If the phone enters deep sleep you might ended up with a bricked modem.**
