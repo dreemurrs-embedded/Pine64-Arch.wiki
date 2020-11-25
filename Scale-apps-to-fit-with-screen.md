@@ -1,5 +1,7 @@
 For apps that aren't supported for mobile (e.g. gnome-system-monitor, gnome-maps,...), it's possible to make Phoc to scale the app to fit with the display.
 
+## Per-app settings
+
 As of phoc-0.4.0-2, scale-to-fit helper script is available, which makes this task simpler, and it's also very easy to adapt it to an app.
 
 To do this, open the terminal:
@@ -21,3 +23,9 @@ Let's say, you want to use KeePassXC, which does not scale well by default, but 
     [4049990.198] -> xdg_toplevel@21.set_app_id("org.keepassxc.KeePassXC")
 
 The part between the “” is what you are looking for. Just run `$ scale-to-fit org.keepassxc.KeePassXC on` and the next time you start KeePassXC, it should be usable.
+
+## Global settings
+
+You can tell Phoc to scale every app that doesn't fit the screen. Tested with 0.5.1-1.
+
+    gsettings set sm.puri.phoc scale-to-fit true
