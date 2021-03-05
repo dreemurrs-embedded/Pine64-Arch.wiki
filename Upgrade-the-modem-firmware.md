@@ -1,15 +1,27 @@
-## The following instructions are directed towards terminal and professional users. Do it at your own risk!
+### The following instructions are directed towards terminal and professional users.
+# Do it at your own risk!
 
-### Symptoms: 
+## Symptoms: 
+
+If you check the modem log with `journalctl` (
+  `-k = --dmesg`, `-g = --grep`,
+  [ArchWiki](https://wiki.archlinux.org/index.php/Systemd/Journal),
+  [man page](https://man.archlinux.org/man/journalctl.1)
+):
+
+```
+$ journalctl -k -g modem
+```
 
 In the kernel log, this warning shows:
+
 ```
-[   30.584116] modem-power serial1-0: Your modem has an outdated firmware. Latest know version is EG25GGBR07A08M2G_01.002.07. Consider updating.
+[...] modem-power serial1-0: Your modem has an outdated firmware. Latest know version is EG25GGBR07A08M2G_01.002.07. Consider updating.
 ```
 
-### Solution:
+## Solution:
 
-To upgrade the firmware you need to clone [this repository](https://github.com/Biktorgj/quectel_eg25_recovery):
+To upgrade the firmware, you need to clone [this repository](https://github.com/Biktorgj/quectel_eg25_recovery):
 ```
 [~] $ git clone https://github.com/Biktorgj/quectel_eg25_recovery
 ```
@@ -21,11 +33,19 @@ After done, change to the directory and run this command and patiently wait:
 
 **It is recommended to disable sleep mode, or plug the device into the charger while upgrading the firmware! If the phone enters deep sleep you might ended up with a bricked modem.**
 
-When the upgrade process is done, the modem automatically reboots. The boot up process will take around 30-60 seconds.
+When the upgrade process is done, the modem will reboot automatically.
+The boot up process will take around 30-60 seconds.
 
-You can confirm if it has fully booted by checking lsusb (a part of usbutils package), the modem should be:
+You can confirm if it has fully booted by checking `lsusb` (a part of `usbutils` package), the modem should be:
 ```
 Bus 003 Device 002: ID 2c7c:0125 Quectel Wireless Solutions Co., Ltd. EC25 LTE modem
 ```
 
 After done, reboot the device to make sure the OS modem driver applies new configuration.
+
+----
+
+You can also find the firmware release notes in that repo, which are pdf files in
+[English](https://raw.githubusercontent.com/Biktorgj/quectel_eg25_recovery/EG25GGBR07A08M2G_01.002.01.002/Quectel_EG25-G-GB_Firmware_Release_Notes_V0708_01.002.01.002.pdf)
+and
+[Simplified Chinese](https://raw.githubusercontent.com/Biktorgj/quectel_eg25_recovery/EG25GGBR07A08M2G_01.002.01.002/Quectel_EG25-G-GB_软件版本变更说明_V0708.01.002.01.002.pdf).
