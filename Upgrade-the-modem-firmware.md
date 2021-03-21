@@ -1,5 +1,7 @@
 ### The following instructions are directed towards terminal and professional users.
-# Follow along at your own risk!
+## Follow along at your own risk!
+
+**NOTE: If you've already updated the modem firmware from another distribution, you DO NOT need to perform this process again, unless your modem is showing symptoms again.**
 
 ## Symptoms: 
 
