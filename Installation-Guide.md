@@ -1,18 +1,18 @@
-This document guides the user how to install Arch ARM/DanctNIX on their PinePhone (or PineTab).
+This document guides the user on how to install Arch Linux ARM/DanctNIX to their PinePhone (or PineTab).
 
 # Obtaining the disk image
-You can download the latest image from the [Releases](https://github.com/dreemurrs-embedded/Pine64-Arch/releases) section, make sure you pick the correct image for the target device.
+You can download the latest image from the [Releases](https://github.com/dreemurrs-embedded/Pine64-Arch/releases) section. Make sure you pick the correct image for your device.
 
-**The barebone image only contains a bare minimal setup of Arch with only TTY, do not select this unless you know what you're doing. However, if you choose to do so please check out this [page](https://github.com/dreemurrs-embedded/Pine64-Arch/wiki/Barebone-Image-Quick-Start) after you flashed the image.**
+**The barebones image only contains a minimal, TTY-only setup of Arch, please do not select this unless you know what you're doing. However, if you choose to do so please check out [this page](https://github.com/dreemurrs-embedded/Pine64-Arch/wiki/Barebone-Image-Quick-Start) after you flash the image for instructions on how to proceed.**
 
-Once downloaded, extract it from the archive using unxz or another tool of your choice.
+Once downloaded, extract the image from the archive using unxz or another tool of your choice.
 ```
 sid@tablet-chan ~/Downloads> unxz archlinux-pinephone-phosh-20210214.img.xz
 ```
 
 # Write the disk image
 
-This page from [Pine64 Wiki](https://wiki.pine64.org/index.php/PinePhone_Installation_Instructions#Installation_to_eMMC_.28Optional.29) contains information on how to flash the image.
+[This page](https://wiki.pine64.org/index.php/PinePhone_Installation_Instructions#Installation_to_eMMC_.28Optional.29) from Pine64 Wiki contains information on how to flash the image.
 
 Once you have done that, power on your PinePhone.
 
@@ -27,5 +27,10 @@ If all went well, you should be booted to Arch Linux.
 # Post install
 ### Default PIN & how to change it
 The default PIN to login is 123456.
-
-It is recommended to change this PIN number. To do so (TODO)
+It is recommended to change this PIN number. To do so, (TODO)
+### Update software
+The image available in the Releases section is only built periodically. To ensure you have the latest software, open up a new terminal and run:
+```sudo pacman -Syu```
+Enter your password when prompted.
+### Update the modem firmware
+If you haven't already done so, follow the [instructions](https://github.com/dreemurrs-embedded/Pine64-Arch/wiki/Upgrade-the-modem-firmware) on our wiki to update your modem firmware.
