@@ -23,7 +23,7 @@ Your modem firmware is outdated, and you should update it.
 
 ## Resolution:
 
-To upgrade the firmware, you need to clone [this repository](https://github.com/Biktorgj/quectel_eg25_recovery):
+To upgrade the firmware, you need to clone [this repository](https://github.com/Biktorgj/quectel_eg25_recovery) first:
 ```
 [~] $ git clone https://github.com/Biktorgj/quectel_eg25_recovery
 ```
