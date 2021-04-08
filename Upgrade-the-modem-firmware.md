@@ -23,7 +23,8 @@ Your modem firmware is outdated, and you should update it.
 
 ## Resolution:
 
-To upgrade the firmware, you need to clone [this repository](https://github.com/Biktorgj/quectel_eg25_recovery) first:
+To upgrade the firmware, you need to clone [this repository](https://github.com/Biktorgj/quectel_eg25_recovery) first,
+for version EG25GGBR07A08M2G_01.002.07, the size is 119.75MB or 114.21MiB:
 ```
 [~] $ git clone https://github.com/Biktorgj/quectel_eg25_recovery
 ```
