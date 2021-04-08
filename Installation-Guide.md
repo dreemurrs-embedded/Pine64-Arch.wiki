@@ -27,7 +27,7 @@ If all went well, you should be booted to Arch Linux.
 # Post install
 ### Default PIN & how to change it
 The default PIN to login is 123456.
-It is recommended to change this PIN number. To do so, open the "Settings" application, the scroll down to the "Users" category, click on the password field to update it.
+It is recommended to change this PIN number. To do so, open the "Settings" application, then scroll down to the "Users" category, by default you'll find one user 'Alarm': click on the password field to update it.
 You can alternatively open a Terminal and type the command ```passwd```.
 ### Update software
 The image available in the Releases section is only built periodically. To ensure you have the latest software, open up a new terminal and run:
