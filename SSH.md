@@ -12,4 +12,4 @@ SSH can be disabled by running the command above, but changing from `enable` to 
 $ sudo systemctl disable --now sshd
 ```
 
-On the barebone image, this is enabled by default as a way for tinkerers to build their own environment without attaching a keyboard directly to the device.
+**On the barebone image, this is enabled by default** as a way for tinkerers to build their own environment without attaching a keyboard directly to the device. You can safely disable it when you don't need it anymore.
