@@ -4,6 +4,12 @@ If you have never installed Arch on an x86 desktop computer, then I would not re
 
 This process is very similar to desktop Arch found at [wiki.archlinux.org/title/Installation_guide](https://wiki.archlinux.org/title/Installation_guide): a few steps are not applicable, some are different, and a few additional steps are needed.
 
+## Currently Not Working or Missing
+
+These instructions are missing a manual U-Boot setup, the instructions just have you copy the boot partition from the boot media.
+
+Wifi is not working for some reason, still figuring out why.
+
 # Boot Media
 
 Just like desktop Arch, you must create a boot media (on an SD card) to insert into the device to install Arch with.  Follow the standard Arch ARM install process onto an SD card, and boot to it on your PinePhone.
