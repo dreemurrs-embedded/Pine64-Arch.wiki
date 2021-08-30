@@ -74,16 +74,16 @@ Create your hostname (`echo $HOSTNAME > /mnt/etc/hostname`).
 
 ```
 arch-chroot /mnt
-arch-chroot "$BUILD_DIR" systemctl enable NetworkManager
-arch-chroot "$BUILD_DIR" systemctl enable ModemManager
+systemctl enable NetworkManager
+systemctl enable ModemManager
 
 # Phosh
-arch-chroot "$BUILD_DIR" systemctl enable phosh
+systemctl enable phosh
 # Plasma Mobile
-arch-chroot "$BUILD_DIR" systemctl enable lightdm
+systemctl enable lightdm
 # Barebone
-arch-chroot "$BUILD_DIR" systemctl enable sshd
-arch-chroot "$BUILD_DIR" systemctl enable usb-tethering
+systemctl enable sshd
+systemctl enable usb-tethering
 ```
 
 ## Create User and Set Passwords
