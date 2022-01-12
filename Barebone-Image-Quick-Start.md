@@ -4,14 +4,14 @@ After your phone booted with the barebone image, you should see a TTY login prom
 
 There are two ways to take control of the device:
 
-## USB Keyboard + USB OTG / Convergence Dock
-You can either attach a USB keyboard to your device via a USB-OTG cable or the convergence dock. This allows you to login to your device like a normal computer and do whatever you want.
+## USB Keyboard + USB OTG / Convergence Dock / Keyboard Addon
+You can either attach a USB keyboard to your device via a USB-OTG cable, the convergence dock or using the PinePhone keyboard addon. This allows you to login to your device like a normal computer and do whatever you want.
 
 Login credentials:
 - root: root
 - alarm: 123456
 
-**This will not work on a non-fixed Braveheart/UBports Edition device or non-flashed ANX7688 controller.**
+**Dock/OTG will not work on a non-fixed Braveheart/UBports Edition device or non-flashed ANX7688 controller.**
 
 ## From a computer
 If you do not have a USB keyboard or a OTG cable, you can plug the device to a computer, now you should see a new network interface on your computer.
