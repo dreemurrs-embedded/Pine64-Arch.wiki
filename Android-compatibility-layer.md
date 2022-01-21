@@ -1,6 +1,8 @@
 # Waydroid
 **NOTE: You may have issue with networking if you have Anbox installed alongside with Waydroid.**
 
+**NOTE: Waydroid does not work on encrypted file system.**
+
 To setup Waydroid, run the following command:
 
 ```
