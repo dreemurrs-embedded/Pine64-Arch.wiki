@@ -31,3 +31,4 @@ Read the [ArchWiki](https://wiki.archlinux.org) for more information on how to s
 
 # NOTE
 - Remember to secure your SSH server with keys and disable password authentication. (or disable the service if you don't use it anymore)
+- Root login is enabled by default on barebone images, you can login with the password 'root'. Please disable this or change the password to a stronger one.
