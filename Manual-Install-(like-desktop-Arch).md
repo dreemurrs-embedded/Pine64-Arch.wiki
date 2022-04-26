@@ -56,7 +56,7 @@ For PineTab replace `pinephone` with `pinetab`.
 
 For Phosh include `danctnix-phosh-ui-meta dialog kgx`.
 
-For Plasa include `danctnix-pm-ui-meta`.
+For Plasma include `danctnix-pm-ui-meta`.
 
 For Barebone include `danctnix-usb-tethering openssh`.
 
