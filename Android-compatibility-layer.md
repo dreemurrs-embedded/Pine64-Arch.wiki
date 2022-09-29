@@ -22,6 +22,8 @@ ro.hardware.gralloc=default
 ro.hardware.egl=swiftshader
 ```
 
+Or, you could use a custom Waydroid image based on LineageOS 18.1, you can read more in [this issue](https://gitlab.freedesktop.org/mesa/mesa/-/issues/5928).
+
 # Anbox
 **Anbox is deprecated, however if you're using X11 environment then this is the only way for now.**
 
